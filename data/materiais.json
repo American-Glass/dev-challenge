@@ -1,0 +1,125 @@
+[
+  {
+    "id": "MR2X1",
+    "name": "Mesa Retangular 2m x 1m",
+    "dimensions": "2m x 1m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "MR3X2",
+    "name": "Mesa Retangular 3m x 2m",
+    "dimensions": "3m x 2m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "MR1X-5",
+    "name": "Mesa Retangular 1m x 50cm",
+    "dimensions": "1m x 50cm",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "MR4X2",
+    "name": "Mesa Retangular 4m x 2m",
+    "dimensions": "4m x 2m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "MR3X1",
+    "name": "Mesa Retangular 3m x 1m",
+    "dimensions": "3m x 1m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "MR5X2",
+    "name": "Mesa Retangular 5m x 2m",
+    "dimensions": "5m x 2m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "GAV001",
+    "name": "Gaveta",
+    "type": "furniture_component",
+    "material": "madeira"
+  },
+  {
+    "id": "MCJ001",
+    "name": "Mesa com Cadeira Jantar",
+    "type": "dining_set",
+    "material": "madeira"
+  },
+  {
+    "id": "MLX001",
+    "name": "Mesa Luxo",
+    "type": "mesa",
+    "material": "madeira",
+    "category": "premium"
+  },
+  {
+    "id": "MQ1X1",
+    "name": "Mesa Quadrada 1m x 1m",
+    "dimensions": "1m x 1m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "MQ2X2",
+    "name": "Mesa Quadrada 2m x 2m",
+    "dimensions": "2m x 2m",
+    "type": "mesa",
+    "material": "madeira"
+  },
+  {
+    "id": "PAR001",
+    "name": "Parafuso",
+    "type": "hardware",
+    "material": "metal"
+  },
+  {
+    "id": "PRG001",
+    "name": "Prego",
+    "type": "hardware",
+    "material": "metal"
+  },
+  {
+    "id": "PUX001",
+    "name": "Puxador",
+    "type": "hardware",
+    "material": "metal"
+  },
+  {
+    "id": "TAM001",
+    "name": "Tampo de Mesa",
+    "type": "furniture_component",
+    "material": "madeira"
+  },
+  {
+    "id": "TAM002",
+    "name": "Tampo de Mesa Quadrada",
+    "type": "furniture_component",
+    "material": "madeira"
+  },
+  {
+    "id": "TAM003",
+    "name": "Tampo de Mesa Redonda",
+    "type": "furniture_component",
+    "material": "madeira"
+  },
+  {
+    "id": "TAM004",
+    "name": "Tampo de Mesa Oval",
+    "type": "furniture_component",
+    "material": "madeira"
+  },
+  {
+    "id": "TAM005",
+    "name": "Tampo de Mesa Hexagonal",
+    "type": "furniture_component",
+    "material": "madeira"
+  }
+]
