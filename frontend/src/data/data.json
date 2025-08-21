@@ -1,0 +1,18 @@
+{
+  "sales_orders": [
+    { "id": "#20450", "name": "Mesa retangular 2m x 1m", "quantity": "20pc" },
+    { "id": "#20451", "name": "Cadeira preta com estofado", "quantity": "15pc" }
+  ],
+  "purchase_orders": [
+    { "id": "#30510", "name": "Painel de madeira", "quantity": "50pc" }
+  ],
+  "materials": [
+    { "id": "#M101", "name": "Parafuso 5mm", "quantity": "200pc" }
+  ],
+  "equipments": [
+    { "id": "#E900", "name": "Furadeira industrial", "quantity": "3un" }
+  ],
+  "workforce": [
+    { "id": "#W001", "name": "Montador especializado", "quantity": "2" }
+  ]
+}
