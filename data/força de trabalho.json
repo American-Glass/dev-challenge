@@ -1,0 +1,38 @@
+[
+  {
+    "id": "MOB001",
+    "name": "João Silva",
+    "role": "Montador de Mesas",
+    "department": "Produção",
+    "skill_level": "senior",
+    "hourly_rate": 25.0,
+    "availability": "available"
+  },
+  {
+    "id": "MOB002",
+    "name": "Maria Santos",
+    "role": "Cortadora de Madeira",
+    "department": "Produção",
+    "skill_level": "expert",
+    "hourly_rate": 30.0,
+    "availability": "busy"
+  },
+  {
+    "id": "MOB003",
+    "name": "Pedro Costa",
+    "role": "Acabamento",
+    "department": "Qualidade",
+    "skill_level": "intermediate",
+    "hourly_rate": 20.0,
+    "availability": "available"
+  },
+  {
+    "id": "MOB004",
+    "name": "Ana Oliveira",
+    "role": "Supervisora de Produção",
+    "department": "Gestão",
+    "skill_level": "expert",
+    "hourly_rate": 35.0,
+    "availability": "available"
+  }
+]
