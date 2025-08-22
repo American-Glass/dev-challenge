@@ -3,7 +3,7 @@
 
 ## 📖 Descrição
 
-Este projeto é uma aplicação de busca de dados desenvolvida como parte de um desafio para uma vaga de desenvolvedor júnior. O objetivo principal é permitir que o usuário pesquise informações de forma eficiente em múltiplas fontes de dados (arquivos JSON), que incluem equipamentos, materiais, ordens de compra, ordens de venda e mão de obra.
+Este projeto é uma aplicação de busca de dados desenvolvida como parte de um desafio. O objetivo principal é permitir que o usuário pesquise informações de forma eficiente em múltiplas fontes de dados (arquivos JSON), que incluem equipamentos, materiais, ordens de compra, ordens de venda e mão de obra.
 
 O buscador foi projetado para pesquisar em todas as propriedades de todos os objetos, conforme especificado nos requisitos, e exibir os resultados de forma organizada e agrupada por categoria.
 
