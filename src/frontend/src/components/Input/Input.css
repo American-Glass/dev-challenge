@@ -1,0 +1,27 @@
+.buscador{
+    display: flex;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    border: 2px solid #DDDDDD;
+    border-radius: 8px 0 0 8px;
+    font-size: 20px;
+    color: #818181;
+    box-sizing: border-box; 
+    padding: 10px;
+    padding-left: 20px;
+}
+
+button{
+    background-color: white;
+    border: 2px solid #DDDDDD;
+    border-radius: 0 8px 8px 0;
+    min-width: 40px;
+    box-sizing: border-box;
+}
+
+.lupa{
+    width: 30px;
+}

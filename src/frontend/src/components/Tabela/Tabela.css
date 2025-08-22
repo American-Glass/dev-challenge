@@ -1,0 +1,55 @@
+
+th, td{
+    padding: 10px;
+}
+
+.titulo{
+    color: rgb(76, 76, 76);
+}
+
+.quantidade{
+    color: #9b9b9bdd;
+    font-weight: normal;
+    font-size: 12px;
+    text-align: end;
+}
+
+.celula-vazia{
+    color: #9b9b9bdd;
+    font-size: 15px;
+    text-align: center;
+}
+
+table {
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid #DDDDDD;
+  border-collapse: collapse;
+  font-size: 20px;
+}
+
+a{
+  color: #B70F0A;
+}
+
+th{
+  text-align: start;
+  padding-left: 10px;
+  
+}
+
+td{
+  text-align: start;
+  
+}
+
+.quantidadeTd{
+    text-align: center;
+}
+
+thead{
+  border-bottom: 2px solid #DDDDDD;
+}
+
