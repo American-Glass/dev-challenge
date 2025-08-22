@@ -1,0 +1,59 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.app-container {
+
+  background-color: #faf7f4; 
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.2rem;
+}
+
+
+
+.multisearch-logo {
+  height: 250px; 
+}
+
+/* "Foram encontrados..." */
+.result-text {
+  color: #ffffff; 
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  display: block;
+}
+
+/* Estilização para o campo de busca */
+.search-input {
+
+  background-color: #fff;
+  border-color: #4e4d4d;
+}
+
+.search-button {
+  /* Estiliza o botão de busca  */
+  background-color: #007bff;
+  border-color: #5a5858;
+  color: #fff;
+}
+
+.search-button:hover {
+  background-color: #046cdc; 
+}
+
+/* Estiliza os cards */
+.card {
+  background-color: #fff;
+  border: 1px solid #4e4d4d;
+}
+/*cabeçalho do card */
+.card-header {
+  background-color: #73aef7fc; 
+  border-bottom: 1px solid #373535;
+}
