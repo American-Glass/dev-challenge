@@ -1,0 +1,221 @@
+{
+  "query": "",
+  "total": 15,
+  "groups": [
+    {
+      "source": "sales_orders",
+      "label": "Pedidos de Venda",
+      "total": 3,
+      "results": [
+        {
+          "id": "SO-1001",
+          "title": "Pedido de venda SO-1001",
+          "description": "Venda de vidro temperado incolor para fachada comercial.",
+          "source": "sales_orders",
+          "metadata": {
+            "cliente": "Construtora Horizonte",
+            "material": "Vidro temperado 10mm",
+            "quantidade": 42,
+            "valorTotal": 18450,
+            "entrega": "2026-07-18"
+          }
+        },
+        {
+          "id": "SO-1002",
+          "title": "Pedido de venda SO-1002",
+          "description": "Pedido de box de vidro para unidades residenciais.",
+          "source": "sales_orders",
+          "metadata": {
+            "cliente": "Residencial Atlântico",
+            "material": "Vidro laminado",
+            "quantidade": 28,
+            "valorTotal": 12600,
+            "entrega": "2026-07-22"
+          }
+        },
+        {
+          "id": "SO-1003",
+          "title": "Pedido especial de reposição",
+          "description": "Reposição urgente de painel de vidro para manutenção predial.",
+          "source": "sales_orders",
+          "metadata": {
+            "cliente": "Shopping Recife Norte",
+            "material": "Painel de vidro serigrafado",
+            "quantidade": 6,
+            "valorTotal": 8100,
+            "entrega": "2026-07-10"
+          }
+        }
+      ]
+    },
+    {
+      "source": "purchase_orders",
+      "label": "Pedidos de Compra",
+      "total": 3,
+      "results": [
+        {
+          "id": "PO-2101",
+          "title": "Pedido de compra PO-2101",
+          "description": "Compra de chapas de vidro comum com fornecedor homologado.",
+          "source": "purchase_orders",
+          "metadata": {
+            "fornecedor": "Glass Supply Brasil",
+            "material": "Vidro comum 6mm",
+            "quantidade": 120,
+            "custoTotal": 9600,
+            "entrega": "2026-07-12"
+          }
+        },
+        {
+          "id": "PO-2102",
+          "title": "Pedido de compra de ferragens",
+          "description": "Itens para instalação e manutenção de portas de vidro.",
+          "source": "purchase_orders",
+          "metadata": {
+            "fornecedor": "Metalúrgica Forte",
+            "material": "Kit ferragens inox",
+            "quantidade": 75,
+            "custoTotal": 4875,
+            "entrega": "2026-07-15"
+          }
+        },
+        {
+          "id": "PO-2103",
+          "title": "Pedido de compra PO-2103",
+          "description": "Fornecedor local para reposição de silicone estrutural.",
+          "source": "purchase_orders",
+          "metadata": {
+            "fornecedor": "Química Nordeste",
+            "material": "Silicone estrutural",
+            "quantidade": 40,
+            "custoTotal": 3200,
+            "entrega": "2026-07-20"
+          }
+        }
+      ]
+    },
+    {
+      "source": "materials",
+      "label": "Materiais",
+      "total": 3,
+      "results": [
+        {
+          "id": "MAT-001",
+          "title": "Vidro temperado 10mm",
+          "description": "Material usado em fachadas, portas e divisórias de alto tráfego.",
+          "source": "materials",
+          "metadata": {
+            "categoria": "Vidros",
+            "unidade": "m2",
+            "estoque": 350,
+            "ativo": true
+          }
+        },
+        {
+          "id": "MAT-002",
+          "title": "Vidro laminado acústico",
+          "description": "Solução para isolamento acústico em projetos corporativos.",
+          "source": "materials",
+          "metadata": {
+            "categoria": "Vidros",
+            "unidade": "m2",
+            "estoque": 180,
+            "ativo": true
+          }
+        },
+        {
+          "id": "MAT-003",
+          "title": "Silicone estrutural",
+          "description": "Insumo utilizado em instalação, vedação e manutenção.",
+          "source": "materials",
+          "metadata": {
+            "categoria": "Insumos",
+            "unidade": "unidade",
+            "estoque": 64,
+            "ativo": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "equipments",
+      "label": "Equipamentos",
+      "total": 3,
+      "results": [
+        {
+          "id": "EQ-3101",
+          "title": "Mesa de corte automática",
+          "description": "Equipamento usado para corte preciso de chapas de vidro.",
+          "source": "equipments",
+          "metadata": {
+            "setor": "Produção",
+            "status": "Operacional",
+            "proximaManutencao": "2026-08-02"
+          }
+        },
+        {
+          "id": "EQ-3102",
+          "title": "Forno de têmpera",
+          "description": "Forno industrial em manutenção preventiva programada.",
+          "source": "equipments",
+          "metadata": {
+            "setor": "Tratamento térmico",
+            "status": "Manutenção",
+            "proximaManutencao": "2026-07-08"
+          }
+        },
+        {
+          "id": "EQ-3103",
+          "title": "Ponte rolante",
+          "description": "Equipamento para movimentação segura de peças de vidro.",
+          "source": "equipments",
+          "metadata": {
+            "setor": "Expedição",
+            "status": "Operacional",
+            "proximaManutencao": "2026-09-14"
+          }
+        }
+      ]
+    },
+    {
+      "source": "workforce",
+      "label": "Mão de Obra",
+      "total": 3,
+      "results": [
+        {
+          "id": "WF-4101",
+          "title": "Equipe de instalação",
+          "description": "Mão de obra especializada para instalação de vidro em fachadas.",
+          "source": "workforce",
+          "metadata": {
+            "responsavel": "Marina Souza",
+            "turno": "Manhã",
+            "especialidade": "Instalação"
+          }
+        },
+        {
+          "id": "WF-4102",
+          "title": "Equipe de manutenção",
+          "description": "Mao de obra dedicada a manutenção corretiva e preventiva.",
+          "source": "workforce",
+          "metadata": {
+            "responsavel": "Carlos Lima",
+            "turno": "Tarde",
+            "especialidade": "Manutenção"
+          }
+        },
+        {
+          "id": "WF-4103",
+          "title": "Operadores de corte",
+          "description": "Profissionais responsáveis pelo corte e separação de vidro.",
+          "source": "workforce",
+          "metadata": {
+            "responsavel": "Renata Alves",
+            "turno": "Noite",
+            "especialidade": "Produção"
+          }
+        }
+      ]
+    }
+  ]
+}
